@@ -70,6 +70,7 @@ class CfgPatches
 			"JA_104th_Jumppack_JT12_Magnum_LR",
 			"JA_104th_Jumppack_JT12_Kage_LR",
 			"JA_104th_Jumppack_JT12_Freq_LR",
+			"JA_104th_Jumppack_JT12_Boombox_LR",
 			"JA_104th_Jumppack_JT12_Warhawk_Medic_LR",
 			"JA_104th_Jumppack_JT12_Warhawk_Medic_1_LR",
 			"JA_104th_Jumppack_JT12_Warhawk_2_Medic_LR",
@@ -1402,6 +1403,15 @@ class CfgVehicles
         scopeCurator = 2;
         displayname = "Clone Trooper JT12 LR (104th Freq)";
         hiddenSelectionsTextures[] = {"Jangos_Armory_Backpacks\data\Textures\104th_AB_Freq_Jumppack.paa"};
+        maximumLoad = 450;
+    };
+    class JA_104th_Jumppack_JT12_Boombox_LR : JA_104th_Jumppack_JT12_LR_Journeyman
+    {
+        author = "Dak";
+        scope = 2;
+        scopeCurator = 2;
+        displayname = "Clone Trooper JT12 LR (104th Boombox)";
+        hiddenSelectionsTextures[] = {"Jangos_Armory_Backpacks\data\Textures\104th_Jumppack_JT12_Boombox.paa"};
         maximumLoad = 450;
     };
 

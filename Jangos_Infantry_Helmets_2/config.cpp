@@ -56,6 +56,7 @@ class CfgPatches
             "JA_104th_Jesse_Helmet_Ground",
             "JA_104th_Tanx_Helmet_Ground",
             "JA_104th_Iron_Helmet_Ground",
+            "JA_104th_Bruno_Helmet_Ground",
             "JA_104th_Fearless_Helmet_Ground"
         };
         weapons[] = {
@@ -118,7 +119,8 @@ class CfgPatches
             "JA_104th_Romeo_Helmet",
             "JA_104th_Jesse_Helmet",
             "JA_104th_Tanx_Helmet",
-            "JA_104th_Iron_Helmet"
+            "JA_104th_Iron_Helmet",
+            "JA_104th_Bruno_Helmet"
         };
     };
 };
@@ -844,6 +846,24 @@ class CfgWeapons
         displayname = "Clone Trooper P2 Helmet (104th Iron)";                                                                                                                          // the name it will be in game
         hiddenSelectionsTextures[] = {"Jangos_Infantry_Helmets_2\data\Textures\104th_P2_Iron_Helmet.paa", "\ls\core\addons\characters_clone_legacy\helmets\phase2\data\visor_co.paa"}; // the file path to the texture
     };
+    class JA_104th_Bruno_Helmet : ls_gar_phase2_helmet
+    {
+        author = "Dak";
+        scopeArsenal = 2;
+        side = 1;
+        grad_slingHelmet_allow = "true";
+        displayname = "Clone Trooper P2 Helmet (104th Bruno)";                                                                                                                          // the name it will be in game
+        hiddenSelectionsTextures[] = {"Jangos_Infantry_Helmets_2\data\Textures\104th_P2_Bruno_Helmet.paa", "\ls\core\addons\characters_clone_legacy\helmets\phase2\data\visor_co.paa"}; // the file path to the texture
+    };
+    class JA_104th_Tanker_Helmet : ls_gar_phase2_helmet
+    {
+        author = "Dak";
+        scopeArsenal = 2;
+        side = 1;
+        grad_slingHelmet_allow = "true";
+        displayname = "Clone Trooper P2 Helmet (104th Tanker)";                                                                                                                          // the name it will be in game
+        hiddenSelectionsTextures[] = {"Jangos_Infantry_Helmets_2\data\Textures\104th_P2_Tanker_Helmet.paa", "\ls\core\addons\characters_clone_legacy\helmets\phase2\data\visor_co.paa"}; // the file path to the texture
+    };
 };
 
 class CfgVehicles
@@ -1550,6 +1570,36 @@ class CfgVehicles
             class _xx_JA_104th_Iron_Helmet
             {
                 name = "JA_104th_Iron_Helmet";
+                count = 1;
+            };
+        };
+    };
+    class JA_104th_Bruno_Helmet_Ground : JA_104th_Holder_Base
+    {
+        scope = 2;
+        scopeArsenal = 2;
+        scopeCurator = 2;
+        displayname = "Clone Trooper P2 Helmet (104th Bruno)"; // the name it will be in game
+        class TransportItems
+        {
+            class _xx_JA_104th_Bruno_Helmet
+            {
+                name = "JA_104th_Bruno_Helmet";
+                count = 1;
+            };
+        };
+    };
+    class JA_104th_Tanker_Helmet_Ground : JA_104th_Holder_Base
+    {
+        scope = 2;
+        scopeArsenal = 2;
+        scopeCurator = 2;
+        displayname = "Clone Trooper P2 Helmet (104th Tanker)"; // the name it will be in game
+        class TransportItems
+        {
+            class _xx_JA_104th_Tanker_Helmet
+            {
+                name = "JA_104th_Tanker_Helmet";
                 count = 1;
             };
         };

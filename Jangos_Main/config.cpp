@@ -4,7 +4,7 @@ class CfgPatches
     {
         author = "Jango's Finest";
         requiredVersion = 0.1;
-        requiredAddons[] = {'BNA_KC_Brandings'};
+        requiredAddons[] = {};
         units[] = {};
         weapons[] = {};
     };
@@ -90,10 +90,8 @@ class CfgDebriefing
     class blacklistedmod
     {
         title = "Blacklisted Mods";
-        subtitle = "One or more mods from the description are not allowed";
-        description = "\
-                    Personal Arsenal\
-                    ";
+        subtitle = "The mods from the description are not allowed";
+        description = "Personal Arsenal, Grenade Indicators, WebKnight's Two Primary Weapons, Kill Confirmed, Kill Confirmed - Hippo's Edit, Asaayu's Group Marker System, Advanced Third Person Camera, X5 Ghost Recon Camera for ARMA 3, RE: 3RD, Custom Third Person Camera View, Hataaylir's C2";
         pictureBackground = "";
         picture = "b_inf";
         pictureColor[] = {0.0, 0.3, 0.6, 1};
