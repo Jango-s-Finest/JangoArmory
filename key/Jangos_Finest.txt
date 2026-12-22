@@ -1,10 +1,10 @@
 Authority:  Jangos_Finest
-Creation:   30/09/2024 01:15:35 (by KLAUS\Nicholas_Brant)
+Creation:   22/12/2026 01:34:17 (by Klaus\Nicholas_Brant)
 
 == PRIVATE KEY ==
-File: C:\Users\Nicholas_Brant\Documents\github\JangoArmory\Jangos_Finest.biprivatekey
-MD5: 1d5b317d5065470350fd9a57cfd12bb0
+File: C:\Users\Nicholas_Brant\Documents\github\JangoArmory\key\Jangos_Finest.biprivatekey
+MD5: 8b368b645e599a8a70de7437f24b82ef
 == PUBLIC KEY ==
-File: C:\Users\Nicholas_Brant\Documents\github\JangoArmory\Jangos_Finest.bikey
-MD5: f30774d9b6e160e5f59a5797ea1e1f21
+File: C:\Users\Nicholas_Brant\Documents\github\JangoArmory\key\Jangos_Finest.bikey
+MD5: 58480579850bbe3da073dd623e422af2
 

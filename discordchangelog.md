@@ -3,13 +3,12 @@ _______________
 ```
 New Gear
 --------------
-- Clone Trooper P2 Helmet (104th Bruno)
-- Clone Trooper JT12 LR (104th Boombox)
-- Clone Trooper P2 Helmet (104th Tanker)
+- Clone Trooper P2 Helmet (104th Vix)
+- Clone Trooper P2 Helmet (104th Number)
 
 Changed Gear
 ------------------
-- Clone Trooper AB Helmet (104th Boombox)
+- Clone Trooper P2 Helmet (104th Aloo)
 
 Removed Gear
 ------------------
@@ -49,4 +48,6 @@ Removed Vehicles & Supplies
 
 ## Changed Display Names
 [list]
+[*] [104th] Mk84 AIR (Daisy Cutter)
+[*] Mk84
 [/list]

@@ -2,9 +2,8 @@
 [h2]Custom Gear[/h2]
 [h3]Added[/h3]
 [list]
-    [*] Clone Trooper P2 Helmet (104th Bruno)
-    [*] Clone Trooper JT12 LR (104th Boombox)
-    [*] Clone Trooper P2 Helmet (104th Tanker)
+    [*] Clone Trooper P2 Helmet (104th Vix)
+    [*] Clone Trooper P2 Helmet (104th Number)
 [/list]
 [h3]Removed[/h3]
 [list]
@@ -12,7 +11,7 @@
 [/list]
 [h3]Changes[/h3]
 [list]
-    [*] Clone Trooper AB Helmet (104th Boombox)
+    [*] Clone Trooper P2 Helmet (104th Aloo)
 [/list]
 
 [h2]Custom Weapons & Attachments[/h2]
@@ -46,5 +45,6 @@
 
 [h2]Changed Display Names[/h2]
 [list]
-    [*] 
+    [*] [104th] Mk84 AIR (Daisy Cutter)
+    [*] Mk84
 [/list]
