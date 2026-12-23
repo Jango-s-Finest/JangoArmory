@@ -28,7 +28,8 @@ class CfgPatches
             "JA_104th_AGM_88",
             "JA_104th_GBU53",
             "JA_104th_AV7_300mm_AMOS",
-            "JA_104th_Gizka_Bomb_ReleaseSystem"
+            "JA_104th_Gizka_Bomb_ReleaseSystem",
+            "JA_104th_Mk84_AIR"
         };
         ammo[] = {
             "JA_104th_AA_Lazer_Ammo",
@@ -48,6 +49,7 @@ class CfgPatches
             "JA_104th_HE_Lazer_Oryx_Ammo",
             "JA_104th_AGM_88_M",
             "Arty_Dropcrate_A",
+            "JA_104th_Mk84_AIR_Ammo"
         };
         magazines[] = {
             "JA_104th_AA_Lazer_MAG_500",
@@ -72,7 +74,8 @@ class CfgPatches
             "JA_104th_AGM_88_2rnd_M",
             "JA_104th_GBU53_6rnd_M",
             "Arty_FC_Dropcrate_P_1rnd",
-            "JA_104th_16Rnd_Mk82"
+            "JA_104th_16Rnd_Mk82",
+            "JA_104th_Mk84_AIR_MAG_1"
         };
         requiredVersion = 0.1;
         requiredAddons[] = {};
@@ -270,7 +273,8 @@ class CfgAmmo
         {
             lockSeekDistanceFromParent = 10;
         };
-    } class SensorTemplateLaser;
+    }; 
+    class SensorTemplateLaser;
     class 3AS_Smoke_300mm_AMOS_White;
     class Arty_Dropcrate_A : 3AS_Smoke_300mm_AMOS_White
     {
@@ -338,6 +342,16 @@ class CfgAmmo
             };
         };
     };
+    class FIR_mk84_air;
+    class JA_104th_Mk84_AIR_Ammo : FIR_mk84_air
+    {
+        aiAmmoUsageFlags = "64 + 128 + 256 + 1024";
+        aiAmmoUsageFlagsStrict = 0;
+        class Eventhandlers
+        {
+            Init = "[_this select 0, 50] execVM '\JangosVehiclesWeapons\scripts\daisycutter.sqf';";
+        };
+    };
 };
 
 class CfgMagazines
@@ -355,6 +369,7 @@ class CfgMagazines
     class FIR_Brimstone_DM_std_P_3rnd_M;
     class FIR_AGM88_P_1rnd_M;
     class FIR_GBU53_EWP_6rnd_M;
+    class FIR_Mk84_AIR_P_1rnd_M;
     class 2Rnd_Mk82;
 
     class JA_104th_AA_Lazer_MAG_500 : 3as_V19_800Rnd_Medium_shells
@@ -580,6 +595,16 @@ class CfgMagazines
         initSpeed = 0;
         count = 16;
     };
+    class JA_104th_Mk84_AIR_MAG_1 : FIR_Mk84_AIR_P_1rnd_M
+    {
+        scope = 2;
+        ammo = "JA_104th_Mk84_AIR_Ammo";
+        displayName = "[104th] Mk84 AIR (Daisy Cutter)";
+        descriptionShort = "2000lbs un-guided Daisy Cutter bomb with Air Inflatable Retarder";
+        displayNameShort = "High-drag Daisy Cutter bomb";
+        count = 1;
+        pylonWeapon = "JA_104th_Mk84_AIR";
+    };
 };
 
 class CfgWeapons
@@ -604,6 +629,7 @@ class CfgWeapons
     class manual;
     class FIR_AGM88;
     class FIR_GBU53;
+    class FIR_mk84;
     class 3AS_Sabre_Cannons_Super;
     class Mk82BombLauncher;
     class RocketPods;
@@ -1167,5 +1193,11 @@ class CfgWeapons
         midRangeProbab = 0.01;
         maxRange = 2;
         maxRangeProbab = 0.01;
+    };
+    class JA_104th_Mk84_AIR : FIR_mk84
+    {
+        displayName = "Mk84";
+        displayNameMagazine = "mk84";
+        magazines[] = {"JA_104th_Mk84_AIR_MAG_1"};
     };
 };
